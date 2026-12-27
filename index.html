@@ -402,7 +402,7 @@ noscript .act.hero{opacity:1;position:relative}
     // mark approach
     var mIn=ss(0.40,0.62,p), mScale=lerp(0.42,1.0,ss(0.40,0.96,p));
     var mY=lerp(7,0,ss(0.40,0.9,p))-16*ss(0.86,0.96,p);
-    mark.style.opacity=(mIn*(0.55+0.45*ss(0.78,0.9,p))).toFixed(3);
+    mark.style.opacity=(mIn*(0.34+0.66*ss(0.74,0.9,p))).toFixed(3);
     mark.style.transform='translate3d(0,'+mY.toFixed(2)+'vh,0) scale('+mScale.toFixed(3)+') rotate('+lerp(-7,0,ss(0.40,0.9,p)).toFixed(2)+'deg)';
 
     glow.style.opacity=(mIn*0.9).toFixed(3);
